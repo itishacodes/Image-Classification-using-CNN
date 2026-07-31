@@ -1,11 +1,11 @@
 # AI-ML-Assignment-9
 # Image Classification using Convolutional Neural Networks (CNN)
 
-**Author:** Nivedita Soni  
+**Author:** Itisha Maheshwari
 
-**Registration Number:** 23BCE10556 
+**Registration Number:** 23BCE10851
 
-**Application Number:** IN26011629
+**Application Number:** IN26011626
 
 **Batch Number:** 1A
 
